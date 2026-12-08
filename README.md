@@ -22,8 +22,6 @@ Currently: **Light Healthcare** (HMS for hospitals) · **Orbit AI** · LFX Mento
 - **Docs/security fix** in [`krkn-chaos/website`](https://github.com/krkn-chaos/website): fixed placeholder URLs in `hugo.yaml`, added `noopener`/`target` hardening against tab-nabbing on feedback links. [View commit →](https://github.com/krkn-chaos/website/commit/755bb1b2b0a2442741892b9b9ddb0ee63047c078)
 - **RISC-V core (open)** — sepc/vsepc write-mask fixes for `IALIGN=32` in [`bsc-loca/csr` #7](https://github.com/bsc-loca/csr/pull/7) and [`bsc-loca/sargantana` #78](https://github.com/bsc-loca/sargantana/pull/78)
 
-*Some merge-commit links above point directly to the commit rather than the PR page — those PRs were opened from a prior GitHub account that's since been restricted, so the PR page itself is inaccessible even though the merged commit is permanent, public git history.*
-
 
 ### Stack
 
